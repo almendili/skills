@@ -1,0 +1,13 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "Architecture",
+      "description": "Skills for mapping a repository as an interactive isometric city of real subsystems and call paths.",
+      "skills": [
+        "architecture-map"
+      ]
+    }
+  ]
+}

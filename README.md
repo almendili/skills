@@ -3,14 +3,21 @@
 Agent skills — portable instruction packs in the `SKILL.md` format, usable by
 any harness that reads it (Claude Code, Codex, Cursor, Gemini CLI, and others).
 
+[![skills.sh](https://skills.sh/b/almendili/skills)](https://skills.sh/almendili/skills)
+
 | Skill | What it does |
 |---|---|
 | [architecture-map](architecture-map/) | Builds an interactive isometric map of a repository — buildings sized by real measurements, flows tracing real call paths, and a drift counter that fails CI when the map falls behind the code. |
 
 ## Installing
 
-Skills are discovered from a directory your tool scans. Symlink rather than
-copy, so `git pull` here updates every install at once:
+With the [skills](https://www.skills.sh) CLI:
+
+```bash
+npx skills add almendili/skills
+```
+
+Or symlink rather than copy, so `git pull` here updates every install at once:
 
 ```bash
 # Claude Code (global, all projects)
